@@ -1,0 +1,8 @@
+# 가상환경과 파이썬 임시 파일
+.venv/
+__pycache__/
+.pytest_cache/
+
+# 실행할 때마다 새로 생기는 로그·그림
+logs/
+*.png
